@@ -1,0 +1,95 @@
+{
+  "config": {
+    "name": "D_seg_meta",
+    "backbones": "hybrid",
+    "use_meta": true,
+    "images": "imgseg224",
+    "lr": 8.583993679362625e-06,
+    "dropout": 0.024459870827450825,
+    "lora_r": 0,
+    "lora_alpha": 6.239432538321937,
+    "epochs": 5,
+    "batch": 16,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "amp": true
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.23458313504000952,
+      "val_loss": 0.212896466255188
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1830439931494575,
+      "val_loss": 0.19844035804271698
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.15478239266964536,
+      "val_loss": 0.20252686738967896
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.13712857745592208,
+      "val_loss": 0.18692004680633545
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.10592152385545421,
+      "val_loss": 0.2187652289867401
+    }
+  ],
+  "best_epoch": 4,
+  "minutes": 7.067865093549092,
+  "n_train": 4037,
+  "n_val": 611,
+  "n_test": 1293,
+  "trainable_params": 114038689,
+  "total_params": 114038689,
+  "meta_encoder": {
+    "age_min": 15.0,
+    "age_max": 90.0,
+    "age_median": 50.0,
+    "cats": {
+      "sex": [
+        "female",
+        "male"
+      ],
+      "anatom_site_general_challenge": [
+        "head/neck",
+        "lower extremity",
+        "oral/genital",
+        "palms/soles",
+        "torso",
+        "upper extremity"
+      ]
+    }
+  },
+  "branch_ablation_test_auroc": {
+    "full": 0.9550772461376932,
+    "without_convnext": 0.9585983200839957,
+    "without_vit": 0.8447015149242537,
+    "without_meta": 0.9548335083245838
+  },
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "hook": {
+    "metadata_permutation_importance": {
+      "base_auroc": 0.9550772461376932,
+      "age_approx": {
+        "mean_drop": -2.474876256177705e-05,
+        "sd": 1.601481663722273e-05
+      },
+      "sex": {
+        "mean_drop": -6.824658767052849e-05,
+        "sd": 4.637655567343721e-05
+      },
+      "anatom_site_general_challenge": {
+        "mean_drop": 0.0002932353382331776,
+        "sd": 8.69245039914732e-05
+      }
+    }
+  }
+}

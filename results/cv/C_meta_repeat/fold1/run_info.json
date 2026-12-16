@@ -1,0 +1,79 @@
+{
+  "config": {
+    "name": "C_meta",
+    "backbones": "hybrid",
+    "use_meta": true,
+    "images": "img224",
+    "lr": 8.583993679362625e-06,
+    "dropout": 0.024459870827450825,
+    "lora_r": 0,
+    "lora_alpha": 6.239432538321937,
+    "epochs": 5,
+    "batch": 16,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "amp": true
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2183377108369867,
+      "val_loss": 0.16297131776809692
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.17164236255098989,
+      "val_loss": 0.1710134893655777
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.13865578518236868,
+      "val_loss": 0.14448630809783936
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.11969811751152873,
+      "val_loss": 0.1774868667125702
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.09741935654616471,
+      "val_loss": 0.1766199767589569
+    }
+  ],
+  "best_epoch": 3,
+  "minutes": 7.037308196226756,
+  "n_train": 4037,
+  "n_val": 710,
+  "n_test": 1194,
+  "trainable_params": 114038689,
+  "total_params": 114038689,
+  "meta_encoder": {
+    "age_min": 15.0,
+    "age_max": 90.0,
+    "age_median": 50.0,
+    "cats": {
+      "sex": [
+        "female",
+        "male"
+      ],
+      "anatom_site_general_challenge": [
+        "head/neck",
+        "lower extremity",
+        "oral/genital",
+        "palms/soles",
+        "torso",
+        "upper extremity"
+      ]
+    }
+  },
+  "branch_ablation_test_auroc": {
+    "full": 0.9516266868794959,
+    "without_convnext": 0.9478962309018488,
+    "without_vit": 0.8870793948041139,
+    "without_meta": 0.9515115034777957
+  },
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "hook": {}
+}

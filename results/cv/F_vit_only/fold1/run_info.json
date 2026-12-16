@@ -1,0 +1,56 @@
+{
+  "config": {
+    "name": "F_vit_only",
+    "backbones": "vit",
+    "use_meta": false,
+    "images": "img224",
+    "lr": 8.583993679362625e-06,
+    "dropout": 0.024459870827450825,
+    "lora_r": 0,
+    "lora_alpha": 6.239432538321937,
+    "epochs": 5,
+    "batch": 16,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "amp": true
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2135895312382409,
+      "val_loss": 0.16943834722042084
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.16550933123963701,
+      "val_loss": 0.1655726283788681
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.12901374371203272,
+      "val_loss": 0.14272479712963104
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.11420977057011072,
+      "val_loss": 0.17587614059448242
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.08959623703265696,
+      "val_loss": 0.1754073202610016
+    }
+  ],
+  "best_epoch": 3,
+  "minutes": 4.008391801516215,
+  "n_train": 4037,
+  "n_val": 710,
+  "n_test": 1194,
+  "trainable_params": 85995777,
+  "total_params": 85995777,
+  "meta_encoder": null,
+  "branch_ablation_test_auroc": {},
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu130",
+  "hook": {}
+}

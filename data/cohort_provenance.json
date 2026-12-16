@@ -1,0 +1,52 @@
+{
+  "full_images": 33126,
+  "full_patients": 2056,
+  "full_melanomas": 584,
+  "excluded_unknown_diagnosis": 27124,
+  "excluded_unknown_diagnosis_melanoma": 0,
+  "specific_diagnosis": 6002,
+  "excluded_missing_metadata_among_specific": 61,
+  "excluded_missing_metadata_melanoma": 9,
+  "rule_selected": 5941,
+  "cohort_images_found_in_full": 5941,
+  "cohort_equals_rule": true,
+  "diagnosis_counts_full": {
+    "unknown": 27124,
+    "nevus": 5193,
+    "melanoma": 584,
+    "seborrheic keratosis": 135,
+    "lentigo NOS": 44,
+    "lichenoid keratosis": 37,
+    "solar lentigo": 7,
+    "cafe-au-lait macule": 1,
+    "atypical melanocytic proliferation": 1
+  },
+  "diagnosis_counts_cohort": {
+    "nevus": 5147,
+    "melanoma": 575,
+    "seborrheic keratosis": 130,
+    "lentigo NOS": 44,
+    "lichenoid keratosis": 36,
+    "solar lentigo": 7,
+    "cafe-au-lait macule": 1,
+    "atypical melanocytic proliferation": 1
+  },
+  "melanomas_retained": 575,
+  "benign_retained": 5366,
+  "benign_full": 32542,
+  "retained_patients": {
+    "patients": 1204,
+    "images_per_patient_median": 12.0,
+    "patients_with_melanoma": 427,
+    "age_median": 50.0,
+    "female_%": 45.182724252491695
+  },
+  "excluded_patients": {
+    "patients": 852,
+    "images_per_patient_median": 11.5,
+    "patients_with_melanoma": 1,
+    "age_median": 50.0,
+    "female_%": 50.82159624413145
+  },
+  "unknown_dx_images_of_cohort_patients": 13569
+}
